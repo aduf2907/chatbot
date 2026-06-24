@@ -1,0 +1,105 @@
+# Chatbot AI
+
+Web chatbot sederhana menggunakan Node.js, Express, EJS, dan Google Gemini API.
+
+## Fitur
+
+- Mengirim pesan ke AI
+- Menerima respons AI secara real-time
+- Antarmuka sederhana menggunakan Bootstrap
+- Integrasi dengan Google Gemini API
+
+## Teknologi yang Digunakan
+
+- Node.js
+- Express.js
+- EJS
+- Bootstrap 5
+- Google Gemini API
+
+## Instalasi
+
+Clone repository:
+
+```bash
+git clone <repository-url>
+cd chatbot
+```
+
+Install dependency:
+
+```bash
+npm install
+```
+
+## Konfigurasi Environment
+
+Buat file `.env` di root project:
+
+```env
+GEMINI_API_KEY=YOUR_GEMINI_API_KEY
+```
+
+Dapatkan API Key dari Google AI Studio.
+
+## Menjalankan Aplikasi
+
+```bash
+npm run dev
+```
+
+Aplikasi akan berjalan pada:
+
+```txt
+http://localhost:3000/chatbot
+```
+
+## Struktur Folder
+
+```txt
+chatbot/
+│
+├── app.js
+├── package.json
+├── .env
+│
+├── controllers/
+│   └── chatController.js
+│
+├── routes/
+│   └── chatRoutes.js
+│
+├── public/
+│   └── js/
+│       └── chatbot.js
+│
+└── views/
+    └── chatbot.ejs
+```
+
+## API Endpoint
+
+### POST /chat
+
+Mengirim pesan ke AI.
+
+Request:
+
+```json
+{
+  "message": "Halo"
+}
+```
+
+Response:
+
+```json
+{
+  "success": true,
+  "response": "Halo! Ada yang bisa saya bantu?"
+}
+```
+
+## Author
+
+Dibuat sebagai bagian dari Technical Test Web Developer Internship.
